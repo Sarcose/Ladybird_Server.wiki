@@ -1,14 +1,14 @@
-*** New Player Capabilities ***
+# New Player Capabilities
 This page will cover mods that have added items or innate features which add drastically new mechanics. 
 
-**Backpacks**
+## Backpacks
 These operate just like the ones in the former modded servers. However, they can be renamed with shift+click. Not sure what the controller combination will be. This is a situation where you will likely need to use mouse+kb.
 
 
-**Health Upgrades**
+## Health Upgrades
 
 
-**Flight**
+## Flight
 Several major additions to the content of the world have inspired me to seek out solutions for vertical navigation. Namely:
     - Sky Villages
     - Bosses that fly
@@ -25,25 +25,25 @@ As such, new items have been added that allow for various levels of flight, vert
 
     
     
-**Gravestone**
+## Gravestone
 
-**Mob Catching**
+## Mob Catching
 With the ''Mob Catcher'' item, you can capture and then release hostile or passive mobs. Does not work on boss mobs.
     - Diamondx4, Leadx1: Passive mobs. Includes Villagers. 
     - Netheritex4, Leadx1: Hostile mobs. No bosses
 
 
-**Revive Players**
+## Revive Players
 
 
-**Skill Levels**
-The ''Level Up''
+## Skill Levels
+The ''Level Up'' mod 
 
 
 
 
-**Soul Binding**
+## Soul Binding
 
 
-**Transformation**
+## Transformation
 
