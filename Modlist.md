@@ -1,5 +1,7 @@
 This is the alphabetical modlist. Eventually each one of these will be a link to the mod's own homepage or wiki.  
-  
+
+--As of 12/23 this modlist is incomplete. Several more have been added.
+
 AdventureZ  
 April Fools  
 Architectury  
