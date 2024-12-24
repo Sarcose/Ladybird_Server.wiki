@@ -27,7 +27,10 @@ Ladybird is a modded server with over 500 mods, many of which increase the playe
 * **Ships** have been added for traveling over water. Some of these may be better than the basic boat
 * **Snowballs** can be used to freeze mobs. Create snow golems to protect yourself!
 * **Soulbound**: A new enchantment which can be applied to some items (most items which can take enchantments can be soulbound). Soulbound items stay with you when you die, losing a little durability.
-* **Transforming**: If you can defeat a particularly strong monster, you may _transform into it_ to protect yourself. This could make traveling easier, or extra difficult. Check out the bindings for this in the menu but the starting bind is the `~` key to open up the menu and see what you've unlocked. You can also use a hotkey to swap to other forms. _Warning: While in another form you cannot use weapons!_
+* **Transforming**: If you can defeat a particularly strong monster, you may _transform into it_ to protect yourself. This could make traveling easier, or extra difficult. Check out the bindings for this in the menu but the starting bind is the `~` key to open up the menu and see what you've unlocked. You can also use a hotkey to swap to other forms. 
+* * **Note:** You cannot gain the forms of Bosses or Eldritch Mobs (Killing an Eldritch Mob may grant you access to its base form however).
+* * **Warning** While in another form you cannot use weapons or armor! But you will gain a portion of the health and armor of the mob you changed into.
+* * **WARNING!** If you die while transformed, you forget that transformation! You will have to re-earn it by killing that mob again.
 
 ## Traveling Kit
 When you go traveling there are some new equipment you may want to bring.
