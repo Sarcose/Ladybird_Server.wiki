@@ -10,6 +10,7 @@ Ladybird is a modded server with over 500 mods, many of which increase the playe
 * Most Dungeons now have bosses, but also great loot!
 
 ## Basic Survival Tips
+* **MINIMAP** A minimap has been added, and it acts as a radar to see Mobs. 
 * **Axes** are now classified as _weapons_ with regard to durability loss, meaning they won't lose extra durability when fighting with them. In addition to this, when you use an Axe on a tree, you will _chop it down_ instead of just destroying the one block.
 * **Berries**: There are many colored berries throughout the world which can provide short potion effects when you eat them. Beware: pricking yourself with their bushes can provide the debuff version of that effect!
 * **Death**: When you die your things are put in a grave and you are given a compass to locate it. But be warned! A stronger zombified version of yourself may be there guarding it! Unless it wanders off...
@@ -34,6 +35,7 @@ When you go traveling there are some new equipment you may want to bring.
 * * A **Sleeping bag** or **Hammock**. Using these you can sleep at any time to alleviate fatigue, and also sleep at night to pass the time, without changing your spawn point.
 * * **Campfires** are more useful than ever so be sure to bring supplies: they provide regeneration when near them, ward off Mobs within a certain radius, and can be used to transform rotten flesh into leather now (with a small chance per flesh).
 * * **Empty Bottles** can be used to bottle your XP to save it for later (crouch and use the bottle) or can be consumed while in the water to refill your air. Hold a fiery item in your offhand while using the bottle to prevent your inventory filling with water bottles.
+* * **Golden Feathers** can be made by combining `8xGold + 1xFeather` to give you feather fall.
 * * **Soups** now provide healing. Make some mushroom soups!
 * * **Milk** sates hunger now in addition to removing potion effects
 * * The **Magic Mirror** can be used to teleport back to your spawn. Be warned: this doesn't work across dimensions!
@@ -47,6 +49,11 @@ When you go traveling there are some new equipment you may want to bring.
 * * **Exploding Magma** is a new block made from `8xGunpowder and 1xMagma Cream`
 * **Tridents With Riptide** have been upgraded to enable you to use the Riptide ability whenever you are holding a water bucket in your offhand.
 
+## Find Your Way Around
+To find this mod's content many Quality of Life features have been implemented. Among those are two prominent pieces that give you an excellent option for traveling:
+* The **Explorer's Compass** lets you specify a Structure that it will attempt to locate within a radius.
+* The **Nature's Compass** lets you specify a Biome that it will attempt to locate within a radius.
+
 ## Village Survival
 Living in Villages is a Good Idea for surviving, and there are a few ways that this has been improved:
 * You can now craft a Help Wanted sign next to a job block to attract new Villagers. Place an Emerald Block or Emerald next to it to increase the change one will appear the next morning.
@@ -57,6 +64,19 @@ Living in Villages is a Good Idea for surviving, and there are a few ways that t
 ## Quality of Life
 These are changes which will not help so much with traveling and surviving the horrors of this world, but rather will help ease the frustration of playing, which a more difficult setting can cause.
 * Chests can now be named (as well as backpacks, as stated above). This, combined with the many varieties of chests now available, should help with sorting items.
+* **Crawling** has been implemented although I think that may just be a visual change.
+* Crops are automatically replanted if you use a Hoe to harvest them. Crouch or switch away from the hoe to avoid replanting.
+* **Dimensional Traders** may spawn, instead of regular traders, bringing with them goods from the Nether or the End!
+* **Dismount** another entity that's sitting in your boat or another sittable thing by use-clicking it! Rude! (Doesn't work on players, probably don't try it on hostile mobs)
+* The **Fishing Bell** will ding whenever you've got a fish on the line. Craft it and put it in your inventory.
+* **Followers** teleport whenever you teleport. Make sure you sit down your pets you don't want to come with you!
+* **Iron Door Keys** are available to open Iron Doors and Iron Trapdoors. As far as I know this hasn't enabled Mobs to open these doors.
 * **Hand Over Your Items** enables you to hand a player a whole stack of something right in their inventory, skipping the "toss it on the ground" step. To do this, Crouch in front of the player, target them, and press the drop button (I have to test how this works exactly).
+* **Gunpowder** can now be crafted from Sulfur and Potassium, found while mining.
 * The **Double Hotbar** mod enables a second hotbar using your lowest row in your inventory. Bind a key in the options menu to swap the whole hotbar on the fly.
-* "Where Is It?" Is a menu option you can bind to a key in the controls menu. It brings up a GUI interface which lets you locate items you've placed in nearby chests. If you're holding an item in your hand when you press the keybind, it highlights that specific item.
+* **Rain Be Gone** is a ritual you can perform by placing a log on the ground surrounded (in any pattern) by 4 or more Cauldrons. Set the log on fire with flint and steel and the rain will be magically sucked into the cauldrons!
+* **Redstone Improvements** Many new redstone blocks are available, and a **Redstone Quill** can be used to draw redstone lines using the redstone powder from your inventory, or a **Redstone Pen** can be created, which comes with its own limited supply of redstone to draw with.
+* Sitting on stairs and slabs is possible
+* **Stack Autorefill** when you are building or using a stack in your hand, when you use the last item in the stack the game will look in your inventory for another stack of the same item and move that stack to your hand.
+* **"Where Is It?"** Is a menu option you can bind to a key in the controls menu. It brings up a GUI interface which lets you locate items you've placed in nearby chests. If you're holding an item in your hand when you press the keybind, it highlights that specific item.
+* **Wool** blocks and furniture can be dyed by use-clicking a dye onto them when they're in the world. This works on all vanilla and most modded items but there may be some it doesn't work on.
