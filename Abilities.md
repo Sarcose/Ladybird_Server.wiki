@@ -28,7 +28,7 @@ As such, new items have been added that allow for various levels of flight, vert
 	* **Jetpack:** A chest item that gives you temporary flight like creative mode. This must be built from a netherite plate + copper + 2x Copper Blocks + 2x fireworks, and must be fueled with a Jetpack Fuel Item crafted with 2x Gunpowder, 1x leather, and 1x lava bucket.  
 	* **Rings:** The potion rings mod allows you to obtain rings that achieve the effect of Slow Falling, Levitation, and Jump Boost.  
 	* **Rockets (Untested):** It might be possible to launch into a rocket and then bail out of it with feather falling.  
-	* **Transformation:** Using the **Remorphed** mod below, you can transform into a flying creature.  
+	* **Transformation:** Using the **Remorphed** mod below, you can transform into a flying creature.
 	* **Wing Helmet:** Part of "Useful Hats," the Wing Helmet gives you the slow falling effect. Sometimes the helmet is afraid of monsters and flies away!   
 While searching through mods, I added many other things that could be helpful, such as blocks that can bounce you high or an item that gives you wall climbing. Be sure to keep an eye out!
   
@@ -42,11 +42,6 @@ The **Healing Pretty Good** mod adds a few heart themed items based around heali
   
 ## Magic Mirror
 Based on the same item from Terraria, the `Magic Mirror` lets you teleport back to your home point at any time. Because of the extra dangerous situations you may get yourself in, this is important. Magic Mirrors have durability and limited use.
-
-## Mob Catching - Relocate Villagers
-With the `Mob Catcher` item, you can capture and then release hostile or passive mobs. Does not work on boss mobs.  
-	* Diamondx4, Leadx1: Passive mobs. **Includes Villagers**.   
-	* Netheritex4, Leadx1: Hostile mobs. No bosses  
   
   
 ## Skill Levels  
@@ -79,3 +74,5 @@ A potentially very impactful mod, Stellaris adds space travel using rockets. The
 
 ## Transformation  
 Consider this one of the most impactful potential gameplay mechanics. When you defeat an enemy, you gain its form in a menu which you can open with `~` (this will likely need to be manually bound for controller input). After transforming, if your form has an ability, it can be activated with `R` and you can then swap to another form with `G`. 
+* * Note: You cannot gain the forms of Bosses and Eldritch mobs.
+* * **WARNING!** If you die while transformed, you forget that transformation! You will have to re-earn it by killing that mob again.
