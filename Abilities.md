@@ -10,32 +10,32 @@ You can breathe from empty bottles underwater, and bottle your XP to save for la
 
 ## Equipment
 More than can possibly be listed in detail. Some examples are:  
-	* Trinkets of various sorts, that go in trinket slots. Such as rings that confer potion effects, totem-like items that spend their charges when you need them to
-	* Useful Hats - hats that grant different abilities  
-   	* Bootify - Boots that grant different abilities  
-	* Hammers and Excavators - tools that can mine 3x3 spaces at a time (possibly more, I don't remember)
+Trinkets of various sorts, that go in trinket slots. Such as rings that confer potion effects, totem-like items that spend their charges when you need them to
+Useful Hats - hats that grant different abilities  
+Bootify - Boots that grant different abilities  
+Hammers and Excavators - tools that can mine 3x3 spaces at a time (possibly more, I don't remember)
 
 ## Flight  
 Several major additions to the content of the world have inspired me to seek out solutions for vertical navigation. Namely:    
-	* **Sky Villages**    
-	* **Bosses that fly**    
-	* The **Towers of the Wild** mod which dots the land with Zelda BOTW style tower structures that serve as a means to survey the land and can be jumped off of.    
-	* Randomized dimensions that could be any shape whatsoever.
+**Sky Villages**    
+**Bosses that fly**    
+The **Towers of the Wild** mod which dots the land with Zelda BOTW style tower structures that serve as a means to survey the land and can be jumped off of.    
+Randomized dimensions that could be any shape whatsoever.
         
 As such, new items have been added that allow for various levels of flight, vertical navigation, or just feather falling. The end goal was to keep the Elytra as the final, "best" flying option, but that is subjective.    
-	* **Dragons:** `Useless Lizards` is a mod with tameable (sometimes hostile) dragons, some of whom can be ridden. Dragons can be given armor and summoned with flutes. `AdventureZ` also provides a hatchable dragon that can be ridden.
-	* **Elytra:** Now influenced by a new momentum mechanic. There is now a HUD icon indicating Elytra durability.  
-	* **Jetpack:** A chest item that gives you temporary flight like creative mode. This must be built from a netherite plate + copper + 2x Copper Blocks + 2x fireworks, and must be fueled with a Jetpack Fuel Item crafted with 2x Gunpowder, 1x leather, and 1x lava bucket.  
-	* **Rings:** The potion rings mod allows you to obtain rings that achieve the effect of Slow Falling, Levitation, and Jump Boost.  
-	* **Rockets (Untested):** It might be possible to launch into a rocket and then bail out of it with feather falling.  
-	* **Transformation:** Using the **Remorphed** mod below, you can transform into a flying creature.
-	* **Wing Helmet:** Part of "Useful Hats," the Wing Helmet gives you the slow falling effect. Sometimes the helmet is afraid of monsters and flies away!   
+**Dragons:** `Useless Lizards` is a mod with tameable (sometimes hostile) dragons, some of whom can be ridden. Dragons can be given armor and summoned with flutes. `AdventureZ` also provides a hatchable dragon that can be ridden.
+**Elytra:** Now influenced by a new momentum mechanic. There is now a HUD icon indicating Elytra durability.  
+**Jetpack:** A chest item that gives you temporary flight like creative mode. This must be built from a netherite plate + copper + 2x Copper Blocks + 2x fireworks, and must be fueled with a Jetpack Fuel Item crafted with 2x Gunpowder, 1x leather, and 1x lava bucket.  
+**Rings:** The potion rings mod allows you to obtain rings that achieve the effect of Slow Falling, Levitation, and Jump Boost.  
+**Rockets (Untested):** It might be possible to launch into a rocket and then bail out of it with feather falling.  
+**Transformation:** Using the **Remorphed** mod below, you can transform into a flying creature.
+**Wing Helmet:** Part of "Useful Hats," the Wing Helmet gives you the slow falling effect. Sometimes the helmet is afraid of monsters and flies away!   
 While searching through mods, I added many other things that could be helpful, such as blocks that can bounce you high or an item that gives you wall climbing. Be sure to keep an eye out!
   
       
 ## Gravestone  
 The Gravestone mod this time is called **You're in Grave Danger**. When you die you spawn a grave at the death location with all your items. This time, when you retrieve your items the mod will remember the exact layout of your inventory and attempt to put everything back where it was.  
-	* Upon respawn, you will receive a compass leading you back to your grave.  
+Upon respawn, you will receive a compass leading you back to your grave.  
 
 ## Health Upgrades  
 The **Healing Pretty Good** mod adds a few heart themed items based around healing and health upgrades. Using Heart Crystal Shards from Lush Cave Biomes, you can craft Heart Crystals to give you temporary extra hearts and Heart Containers to give you permanent extra hearts. Occasionally, Mobs can drop hearts in the same way they drop XP - these heal you.
@@ -46,14 +46,14 @@ Based on the same item from Terraria, the `Magic Mirror` lets you teleport back 
   
 ## Skill Levels  
 The `Level Up` mod provides you the following skill improvements as you level them up:  
-	* Walking (based on Distance Walked)  
-	* Sprinting (based on Distance Sprinted)  
-	* Jumping (number of times Jumped)  
-	* Swimming (distance Swimming)  
-	* Diving (time spent Underwater)  
-	* Mining (Blocks Mined [Ore and Stonelike])  
-	* Combat (Milestone based)  
-    	* A level is gained by Killing The Wither/Enderdragon/Warden  
+Walking (based on Distance Walked)  
+Sprinting (based on Distance Sprinted)  
+Jumping (number of times Jumped)  
+Swimming (distance Swimming)  
+Diving (time spent Underwater)  
+Mining (Blocks Mined [Ore and Stonelike])  
+Combat (Milestone based)  
+    A level is gained by Killing The Wither/Enderdragon/Warden  
         * Killing 100 Blazes grants a level  
         *And more  
         Not all Skills give you a permanent effect. Sprinting for Example gives some Saturation periodically instead. Swimming only activates while underwater
