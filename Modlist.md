@@ -1,34 +1,65 @@
-This is the alphabetical modlist. Eventually each one of these will be a link to the mod's own homepage or wiki.  
+This is the modlist. Eventually this will be completely sorted. Mods may be added or removed as time goes on.
 
-Additional Lights\
+### Major Mods
+Mods that add a large variety of categories or make major gameplay changes
 AdventureZ\
+
+### Appearance
+Beautiful Enchanted Books\
+Bossbar\
+Celestria\
+Chat Heads\
+Chat Signing Hider\
+
+### Blocks and Decorations
+Additional Lights\
 April Fools\
 Architectury\
-Areas\
-ArmadilloScuteArmor\
-Armor Stand Armrs\
-Axes Are Weapons\
-AzureLib\
-Balm\
+Breeze Bounce\
+
+
+### Biomes, Structures, Terrain
 Classic Battle Towers\
-Beautiful Enchanted Books\
-Better Rockets\
-Better Archeology\
 YUNG's Better Dungeons\
 YUNG's Better Mineshafts\
 YUNG's Better Strongholds\
-Biolith\
 BiomesOPlenty\
-jankson\
+
+### Equipment
+ArmadilloScuteArmor\
+Armor Stand Armrs\
+Better Rockets\
 Bootiful\
-Bossbar\
+Charged Charms\
+
+### Fun
+April Fools\
+Camerapture\
+
+
+### Gameplay
+Areas\
+Axes Are Weapons\
+Better Archeology\
 Bottled Air\
 Bottle Your Xp\
-Breeze Bounce\
+Builders Jetpack\
+Combat Roll\
+
+### Mobs
 Breeze Spawn\
 brutalbosses Mod\
-Builders Jetpack\
-Camerapture\
+
+
+
+
+
+
+### Dependencies and Background Mods
+For completion's sake, mods that are only here as libraries or to improve performance.
+Balm\
+Biolith\
+jankson\
 Cardinal Components API\
 Cardinal Components API (base)\
 Cardinal Components API (blocks)\
@@ -38,10 +69,6 @@ Cardinal Components API (items)\
 Cardinal Components API (world saves)\
 Cardinal Components API (scoreboard)\
 Cardinal Components API (worlds)\
-Celestria\
-Charged Charms\
-Chat Heads\
-Chat Signing Hider\
 CICADA\
 cloth-basic-math\
 Cloth Config v15\
@@ -55,7 +82,11 @@ common-lang\
 imageio-core\
 imageio-metadata\
 imageio-webp\
-Combat Roll\
+
+
+
+### Unsorted
+
 Comforts\
 Common Protection API\
 Common Network\
@@ -211,7 +242,6 @@ Blossom Blade\
 Dungeons and Taverns Pillager Outpost Overhaul\
 Dungeons and Taverns Swamp Hut Overhaul\
 Dungeons and Taverns Woodland Mansion Replacement\
-Epic Terrain\
 Level Up\
 RME's Campfire Leather\
 Moog's Soaring Structures\
