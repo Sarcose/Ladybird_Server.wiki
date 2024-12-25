@@ -51,7 +51,7 @@ You can now sleep anywhere (untested in Nether and other dimensions that explode
 For a few seconds after spawning in, your player is invincible to damage.  
 
 ## Shapeshifting (Remorphed and Walkers mod)
-Consider this one of the most impactful potential gameplay mechanics. When you defeat 10 of a kind of enemy, you gain its form in a menu which you can open with `~` (this will likely need to be manually bound for controller input). After transforming, if your form has an ability, it can be activated with `R` and you can then swap to another form with `G`. 
+Consider this one of the most impactful potential gameplay mechanics. When you defeat a certain number of an enemy, you gain its form in a menu which you can open with `~` (this will likely need to be manually bound for controller input). After transforming, if your form has an ability, it can be activated with `R` and you can then swap to another form with `G`. 
 * Note: Not all mobs will have unique abilities or traits. Datapacks must be made to register new abilities with this mod. We can create datapacks in the future as we learn how to.
 * Note: You cannot gain the forms of Bosses and Eldritch mobs.
-* **WARNING!** If you die while transformed, you forget that transformation! You will have to re-earn it by killing that mob 10 times again.
+* **WARNING!** If you die while transformed, you forget that transformation! You will have to re-earn it by killing that mob again.
