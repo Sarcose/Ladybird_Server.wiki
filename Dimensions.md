@@ -36,6 +36,7 @@ Kill a Warden, it will drop a Warden Heart. Create a standing portal with 4x4 re
 ## Infinite Dimensions
 Infinite Dimensions is a mod that generates random dimensions as many times as you can afford to create portals for it. These dimensions can be completely random or Easter Egg dimensions that are preset. They can be filled with a multitude of structures and Biomes just like the overworld, and can be generated with bizarre geography, physics, and other reality-warping effects!
  * Randomized Dimensions can even have coordinate scaling like the Nether. Up to Nether-length distances (8 blocks of overworld per 1 block traveled) can occur.
+ * To "Name" your dimension you can use the Areas mechanic.
 
 To create a portal:
 * Create a Nether Portal (optional: a backing helps)
