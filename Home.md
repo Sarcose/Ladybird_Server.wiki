@@ -11,7 +11,7 @@ A non-exhaustive list of everything this server has been supplied with:
 	* New Crops   
 	* New Blocks, including many many variants to existing blocks   
 	* New Items of nearly every category including weapons and tools, even new weapon categories  
-	* New Biomes  
+	* New Biomes - Overworld, Underground, and the Nether
 	* New Villages, even villages in the sky and underground  
 	* New Dimensions  
 	* New Content to existing dimensions  
