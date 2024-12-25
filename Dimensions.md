@@ -1,6 +1,6 @@
 # Dimensions
 
-The following dimensions and dimension changes are implemented in Ladybird.
+The following dimensions and dimension changes are implemented in Ladybird. Be very careful traveling to another dimension, as every one is filled with fresh horrors. 
 
 ## The Nether
 The Nether has had many improvements to its generation and content.
@@ -34,7 +34,9 @@ Kill a Warden, it will drop a Warden Heart. Create a standing portal with 4x4 re
 
 
 ## Infinite Dimensions
-Infinite Dimensions is a mod that generates random dimensions as many time as you create portals. To create a portal:
+Infinite Dimensions is a mod that generates random dimensions as many times as you can afford to create portals for it. These dimensions can be completely random or Easter Egg dimensions that are preset. They can be filled with a multitude of structures and Biomes just like the overworld, and can be generated with bizarre geography, physics, and other reality-warping effects!
+
+To create a portal:
 * Create a Nether Portal (optional: a backing helps)
 * Write and title a new book using a Book and Quill. Whatever you write is the 'seed' for the portal.
 * Throw the book into the portal (the book is destroyed. Remember or write down its contents if you need to.). It will change color and now be a portal to the new dimension. 
