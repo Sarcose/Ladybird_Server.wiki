@@ -45,4 +45,6 @@ A menu comes up and you can select a planet. Press the freeze button to freeze t
 
 After selecting a planet you will then load into the new Planet Dimension.
 
+## Landing on a Planet
 **At this point you are falling in the Lander.** Getting out of the Lander early will cause the Lander to fall to the ground and explode in a massive explosion.
+ * You will appear to be "on top of" the Lander. In reality, it seems you might be sitting or attached inside it but the model clips out of it. Switch to 3rd person camera view so it doesn't look glitchy. Wait until the Lander lands all the way before proceeding.
