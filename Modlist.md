@@ -156,6 +156,7 @@ Lithostitched\
 Living Things\
 More Grindstone Variants\
 More Loom Variants\
+Notebook\
 Loot integration Mod\
 lootintegrations_betterarcheology Mod\
 lootintegrations_moog Mod\
@@ -203,7 +204,6 @@ Mooshroom Tweaks\
 More Bows and Arrows\
 More Gems\
 More Berries\
-More Mob Variants\
 More Nugget\
 More Zombie Villagers\
 Mo' Structures\
@@ -297,7 +297,6 @@ Solid Mobs\
 Soulbound\
 Sound Physics Remastered\
 SpectreLib\
-Spellbound Weapons\
 Spiders Produce Webs\
 Spyglass Improvements\
 Stack Refill\
