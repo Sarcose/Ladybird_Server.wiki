@@ -2,8 +2,10 @@
 
 The following dimensions and dimension changes are implemented in Ladybird.
 
-## Nether
-### Nether Portals **
+## The Nether
+The Nether has had many improvements to its generation and content.
+
+### Nether Portals
 * Can now be made with crying obsidian, or a mix of regular and crying
 * Can now be one size smaller (4x4 with a 2x2 opening)
 * Can be used to create a randomized dimension (see Infinite Dimensions)
