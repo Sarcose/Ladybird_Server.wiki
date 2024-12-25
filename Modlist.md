@@ -82,16 +82,15 @@ common-lang\
 imageio-core\
 imageio-metadata\
 imageio-webp\
-
+Common Protection API\
+Common Network\
+CompatDatapacks\
+Configuration\
 
 
 ### Unsorted
 
 Comforts\
-Common Protection API\
-Common Network\
-CompatDatapacks\
-Configuration\
 Connectible Chains\
 Cooking for Blockheads\
 CraftedCore\
