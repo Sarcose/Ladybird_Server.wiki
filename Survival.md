@@ -28,28 +28,28 @@ Ladybird is a modded server with over 500 mods, many of which increase the playe
 * **Snowballs** can be used to freeze mobs. Create snow golems to protect yourself!
 * **Soulbound**: A new enchantment which can be applied to some items (most items which can take enchantments can be soulbound). Soulbound items stay with you when you die, losing a little durability.
 * **Transforming**: If you can defeat a particularly strong monster, you may _transform into it_ to protect yourself. This could make traveling easier, or extra difficult. Check out the bindings for this in the menu but the starting bind is the `~` key to open up the menu and see what you've unlocked. You can also use a hotkey to swap to other forms. 
-* * **Note:** You cannot gain the forms of Bosses or Eldritch Mobs (Killing an Eldritch Mob may grant you access to its base form however).
-* * **Warning** While in another form you cannot use weapons or armor! But you will gain a portion of the health and armor of the mob you changed into.
-* * **WARNING!** If you die while transformed, you forget that transformation! You will have to re-earn it by killing that mob again.
+  * **Note:** You cannot gain the forms of Bosses or Eldritch Mobs (Killing an Eldritch Mob may grant you access to its base form however).
+  * **Warning** While in another form you cannot use weapons or armor! But you will gain a portion of the health and armor of the mob you changed into.
+  * **WARNING!** If you die while transformed, you forget that transformation! You will have to re-earn it by killing that mob again.
 
 ## Traveling Kit
 When you go traveling there are some new equipment you may want to bring.
 * **Backpack** - this is equippable in a trinket slot. Backpacks can be renamed, so you can designate one your travel kit
-* * A **Sleeping bag** or **Hammock**. Using these you can sleep at any time to alleviate fatigue, and also sleep at night to pass the time, without changing your spawn point.
-* * **Campfires** are more useful than ever so be sure to bring supplies: they provide regeneration when near them, ward off Mobs within a certain radius, and can be used to transform rotten flesh into leather now (with a small chance per flesh).
-* * **Empty Bottles** can be used to bottle your XP to save it for later (crouch and use the bottle) or can be consumed while in the water to refill your air. Hold a fiery item in your offhand while using the bottle to prevent your inventory filling with water bottles.
-* * **Golden Feathers** can be made by combining `8xGold + 1xFeather` to give you feather fall.
-* * **Soups** now provide healing. Make some mushroom soups!
-* * **Milk** sates hunger now in addition to removing potion effects
-* * The **Magic Mirror** can be used to teleport back to your spawn. Be warned: this doesn't work across dimensions!
-* * The **Soothing Lantern** can be placed to prevent the generation of Eldritch Mobs it can be crafted once you obtain Gold.
-* * Look out in your recipe books for several **Traps** like caltrops, barbed wire and the like. There are all sorts of ways to protect yourself!
-* **Hats** and **Boots** may now be created or found which provide a myriad of buff effects!
-* **Trinkets** are available in multiple slots now and also provide many effects to improve your character. These can range from death totems to auto-healing to speed potions to straight up levitation.
-* **Throwable Fluids** are available in two flavors:
-* * **Throwable Water** spawns a water source block and is made from `4xPrismarine Shard + 1xWater Bucket`
-* * **Throwable Lava** spawns a lava source block and is made from `4xExploding Magma + 1xLava Bucket`
-* * **Exploding Magma** is a new block made from `8xGunpowder and 1xMagma Cream`
+  * A **Sleeping bag** or **Hammock**. Using these you can sleep at any time to alleviate fatigue, and also sleep at night to pass the time, without changing your spawn point.
+  * **Campfires** are more useful than ever so be sure to bring supplies: they provide regeneration when near them, ward off Mobs within a certain radius, and can be used to transform rotten flesh into leather now (with a small chance per flesh).
+  * **Empty Bottles** can be used to bottle your XP to save it for later (crouch and use the bottle) or can be consumed while in the water to refill your air. Hold a fiery item in your offhand while using the bottle to prevent your inventory filling with water bottles.
+  * **Golden Feathers** can be made by combining `8xGold + 1xFeather` to give you feather fall.
+  * **Soups** now provide healing. Make some mushroom soups!
+  * **Milk** sates hunger now in addition to removing potion effects
+  * The **Magic Mirror** can be used to teleport back to your spawn. Be warned: this doesn't work across dimensions!
+  * The **Soothing Lantern** can be placed to prevent the generation of Eldritch Mobs it can be crafted once you obtain Gold.
+  * Look out in your recipe books for several **Traps** like caltrops, barbed wire and the like. There are all sorts of ways to protect yourself!
+  **Hats** and **Boots** may now be created or found which provide a myriad of buff effects!
+  **Trinkets** are available in multiple slots now and also provide many effects to improve your character. These can range from death totems to auto-healing to speed potions to straight up levitation.
+  **Throwable Fluids** are available in two flavors:
+  * **Throwable Water** spawns a water source block and is made from `4xPrismarine Shard + 1xWater Bucket`
+  * **Throwable Lava** spawns a lava source block and is made from `4xExploding Magma + 1xLava Bucket`
+    * **Exploding Magma** is a new block made from `8xGunpowder and 1xMagma Cream`
 * **Tridents With Riptide** have been upgraded to enable you to use the Riptide ability whenever you are holding a water bucket in your offhand.
 
 ## Find Your Way Around
