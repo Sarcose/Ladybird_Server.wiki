@@ -13,7 +13,7 @@ The order to go through the pages should be:
 A non-exhaustive list of everything this server has been supplied with:   
  * New major gameplay mods such as:
  * * AdventureZ, providing a ton of content to explore
- * * Camerapture, which enables you to take pictures of the and then hang them on walls or put them in an album, ingame
+ * * Camerapture, which enables you to take pictures of the world and then hang them on walls or put them in an album, ingame
  * * Deeper and Darker, a huge mod that adds major content to the Deep Dark, including the ability to enter a new Dimension, Otherside
  * * Eldritch Mobs, which enhances any Mob with boss-like qualities (see **Survival** for more info about mob changes)
  * * Remorpher, providing the ability to shapeshift into defeated mobs
