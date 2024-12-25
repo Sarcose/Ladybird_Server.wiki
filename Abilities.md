@@ -33,9 +33,9 @@ The `Level Up` mod provides you the following skill improvements as you level th
 * Diving (time spent Underwater)  
 * Mining (Blocks Mined [Ore and Stonelike])  
 * Combat (Milestone based)  
-* * A level is gained by Killing The Wither/Enderdragon/Warden  
-* * Killing 100 Blazes grants a level  
-* * And more  
+  * A level is gained by Killing The Wither/Enderdragon/Warden  
+  * Killing 100 Blazes grants a level  
+  * And more  
 * Not all Skills give you a permanent effect. Sprinting for Example gives some Saturation periodically instead. Swimming only activates while underwater
 
 ## Sleeping Bags & Hammocks
