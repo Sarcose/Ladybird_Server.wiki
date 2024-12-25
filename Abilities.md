@@ -28,7 +28,7 @@ As such, new items have been added that allow for various levels of flight, vert
  * Changes and upgrades to the **Elytra**
  * A **Jetpack** one can craft
  * Levitation, Feather falling, and high jumping from various items
- * The **Stellaris** mod provides for a rocket. It would be plausible to use these rockets to reach high altitudes then bail, feather falling to your destination (watch out for long render distances)
+ * The **Stellaris** mod provides for a rocket that launches you into the sky
  * **Shapeshifting** into a flying creature  
       
 ## Skill Levels  
