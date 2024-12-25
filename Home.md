@@ -22,6 +22,7 @@ A non-exhaustive list of everything this server has been supplied with:
  * * Remorpher, providing the ability to shapeshift into defeated mobs
  * * Stellaris, giving you the ability to travel to space using advanced technology
  * * Two mods that add towers throughout the game: Classic Battle Towers and Towers of the Wild
+ * * In Testing: The Infinity Cave, a nearly infinite new deep cave below the bedrock layer, played like a roguelike
  * New Mobs, neutral, passive, and aggressive   
  * New Crops   
  * New Blocks, including many many variants to existing blocks   
