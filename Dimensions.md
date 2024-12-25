@@ -37,7 +37,7 @@ Infinite Dimensions is a mod that generates random dimensions as many time as yo
 * Another portal made with the same exact book (text and title) will lead to the same dimension. It seems you get only one entrance per dimension
 
 
-*** Outer Space ***
+## Outer Space
 Through the mod, Stellaris, you can visit moons and planets! See the **Stellaris** page for more info. The planets available right now are all within our solar system. They are:
 * The Moon
 * Mars
