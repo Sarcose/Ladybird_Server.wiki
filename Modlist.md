@@ -216,7 +216,6 @@ Merchant Markers\
 Moog's End Structures\
 MidnightControls\
 MidnightLib\
-Mineral Chance\
 MineTraps\
 MissingWilds\
 MixinSquared\
