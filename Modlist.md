@@ -45,6 +45,7 @@ Bottled Air\
 Bottle Your Xp\
 Builders Jetpack\
 Combat Roll\
+Waystones\
 
 ### Mobs
 Breeze Spawn\
@@ -361,7 +362,6 @@ Villager Hats\
 Villager Names\
 Walkers\
 Warden Tools\
-Waystones\
 Weaker Spiderwebs\
 What Did I Just Kill?\
 WI Zoom\
