@@ -41,7 +41,7 @@ To create a portal:
 * Write and title a new book using a Book and Quill. Whatever you write is the 'seed' for the portal.
 * Throw the book into the portal (the book is destroyed. Remember or write down its contents if you need to.). It will change color and now be a portal to the new dimension. 
   * The portal must be unlocked by using a Diamond on it before it can be used. The Diamond gets consumed.
-* Another portal made with the same exact book (text and title) will lead to the same dimension. It seems you get only one entrance per dimension
+* Another portal made with the same exact book (text and title) will lead to the same dimension.
 
 
 ## Outer Space
