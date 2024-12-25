@@ -49,6 +49,6 @@ Through the mod, Stellaris, you can visit moons and planets! See the **Stellaris
 * The Moon
 * Mars
 * Mercury
-* Venus\
+* Venus
 
 Planets have multiple biomes, structures, new ores and blocks, and aliens to encounter. **Be Warned:** visiting other planets is dangerous, and should be heavily prepared for! However, it is not technically "End Game" content as such, because you can visit a planet as early as getting your first diamond, and can prepare for it simply by mining an abundance available resources and carefully preparing with supplies using the Stellaris mod's machines.
