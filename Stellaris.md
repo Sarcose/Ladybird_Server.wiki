@@ -3,6 +3,7 @@ This page is dedicated to understanding the mechanics and nuances of the Stellar
 
 **Current Problems**
  * None of the aliens in this mod have special traits or abilities granted by the shapeshifting mod, Remorpher (Woodwalkers). A datapack for this can be made at a later time however.
+ * There may be a crash in one or more of the structures found on other planets. I am submitting bug reports and hopefully these may be fixed by the time we get to it in Survival.
 
 **Warning**
  * Be very, very prepared before attempting to leave the planet. Bring lots of supplies.
