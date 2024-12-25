@@ -2,6 +2,12 @@
 This page will cover mods that have added items or innate features which add drastically new mechanics.   
 **Pay Special attention to `Transformation`, the biggest mechanics change to the core gameplay.**
 
+## Character Upgrades
+* Combat rolling has been implemented. It has a short cooldown and must be bound in the menu.
+* Health upgrades are available. See **Survival** for more details.
+* Over time you may level up your basic hidden statistics. See below under **Skill Levels**
+* When in low health, you may enter an **Adrenaline mode** that gives you increased speed, stamina, and damage. Use it to get away!
+
 ## Equipment
 More than can possibly be listed in detail. Some examples are:  
 Trinkets of various sorts, that go in trinket slots. Such as rings that confer potion effects, totem-like items that spend their charges when you need them to
