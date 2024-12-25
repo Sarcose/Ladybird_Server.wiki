@@ -21,6 +21,7 @@ Several major additions to the content of the world have inspired me to seek out
  * **Bosses that fly**    
  * The **Towers of the Wild** mod which dots the land with Zelda BOTW style tower structures that serve as a means to survey the land and can be jumped off of.    
  * Randomized dimensions that could be any shape whatsoever.
+ * Huge sweeping additions to the Nether that justify the need to travel fast to see it all
         
 As such, new items have been added that allow for various levels of flight, vertical navigation, or just feather falling. The end goal was to keep the Elytra as the final, "best" flying option, but that is subjective.    
  * Flying Mounts
