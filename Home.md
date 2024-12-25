@@ -4,12 +4,14 @@
 ## Getting Started
 The first thing to do is configure your controls. Decide whether you want to play with a controller and try to deal with all the keybinds, or play with Keyboard and Mouse and bind keys. There are dozens of bound commands across the many mods in this Server. Not all of them are needed, many of them are very situational, some of them you'll want.  
 
+## Pages
 The order to go through the pages should be:
  * **Survival** - the majority of time may be spent here in the beginning. Tips for the majority of mods that impact gameplay in the early to midgame are included.
  * **Abilities** - A more specific list of the abilities players have
  * **Dimensions** - A list of dimensions included in the server, and how to get to them
  * **Modlist** - A list of all the mods included in the server. It will be sorted over time.
 
+## Server Features
 A non-exhaustive list of everything this server has been supplied with:   
  * New major gameplay mods such as:
  * * AdventureZ, providing a ton of content to explore
