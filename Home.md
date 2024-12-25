@@ -11,12 +11,21 @@ The order to go through the pages should be:
  * **Modlist** - A list of all the mods included in the server. It will be sorted over time.
 
 A non-exhaustive list of everything this server has been supplied with:   
+ * New major gameplay mods such as:
+ * * AdventureZ, providing a ton of content to explore
+ * * Camerapture, which enables you to take pictures of the and then hang them on walls or put them in an album, ingame
+ * * Deeper and Darker, a huge mod that adds major content to the Deep Dark, including the ability to enter a new Dimension, Otherside
+ * * Eldritch Mobs, which enhances any Mob with boss-like qualities (see **Survival** for more info about mob changes)
+ * * Remorpher, providing the ability to shapeshift into defeated mobs
+ * * Stellaris, giving you the ability to travel to space using advanced technology
+ * * Two mods that add towers throughout the game: Classic Battle Towers and Towers of the Wild
  * New Mobs, neutral, passive, and aggressive   
  * New Crops   
  * New Blocks, including many many variants to existing blocks   
  * New Items of nearly every category including weapons and tools, even new weapon categories  
  * New Biomes - Overworld, Underground, and the Nether
  * New Villages, even villages in the sky and underground  
+ * Mods that specifically impact villages, making them better to live in with more features
  * New Dimensions  
  * New Content to existing dimensions  
  * New Mechanics (See **Survival** and **Abilities** to learn more, the mechanics are very interesting)  
