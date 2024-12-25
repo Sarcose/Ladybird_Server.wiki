@@ -20,7 +20,7 @@ This page is dedicated to understanding the mechanics and nuances of the Stellar
 * **Fuel**, which is created by refining **Oil** in a **Refinery**. Oil is found with the **Oil Finder** and pumped out of the ground using a **Pumpjack** - this may be the most time consuming part of the mod. You will need the diamond for this step to create your drill and oil rig (Pumpjack).
 
 ### More Advanced:
-* To Upgrade your rocket you will use **Dash** a material found the moon
+* To Upgrade your rocket you will use **Desh** a material found the moon
 * To provide further upgrades and power the Radioactive Generator you can use **Uranium** from Mercury
 
 To proceed you will need a **lot** of iron, steel, and coal. You will need enough to produce all the machines and infrastructure necessary to eventually construct and fuel your rocket and create and oxygenate your spacesuit, not to mention bringing enough materials to survive once you get to a planet. Once landing on a planet, you will have no way back unless you can craft one there or you brought one with you.
