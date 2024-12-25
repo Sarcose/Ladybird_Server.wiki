@@ -9,6 +9,9 @@ The Nether has had many improvements to its generation and content.
 * Can now be made with crying obsidian, or a mix of regular and crying
 * Can now be one size smaller (4x4 with a 2x2 opening)
 * Can be used to create a randomized dimension (see Infinite Dimensions)
+* Now will "bleed" into the world, corrupting blocks around them.
+* Piglins and Hoglins who follow you through no longer zombify in the overworld (unless they have the Weakened status)
+
 ### New Content
 Noncomprehensively, the nether has:
 * New biomes
