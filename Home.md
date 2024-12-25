@@ -3,9 +3,13 @@
 
 ## Getting Started
 The first thing to do is configure your controls. Decide whether you want to play with a controller and try to deal with all the keybinds, or play with Keyboard and Mouse and bind keys. There are dozens of bound commands across the many mods in this Server. Not all of them are needed, many of them are very situational, some of them you'll want.  
-  
-As of right now, the **Abilities** and **Dimensions** pages are mostly up to date. Navigate over to those pages to see what's available. The **Modlist** is not yet up to date.  
-  
+
+The order to go through the pages should be:
+ * **Survival** - the majority of time may be spent here in the beginning. Tips for the majority of mods that impact gameplay in the early to midgame are included.
+ * **Abilities** - A more specific list of the abilities players have
+ * **Dimensions** - A list of dimensions included in the server, and how to get to them
+ * **Modlist** - A list of all the mods included in the server. It will be sorted over time.
+
 A non-exhaustive list of everything this server has been supplied with:   
 	* New Mobs, neutral, passive, and aggressive   
 	* New Crops   
@@ -15,5 +19,5 @@ A non-exhaustive list of everything this server has been supplied with:
 	* New Villages, even villages in the sky and underground  
 	* New Dimensions  
 	* New Content to existing dimensions  
-	* New Mechanics (See **Abilities** to learn more, the mechanics are very interesting)  
+	* New Mechanics (See **Survival** and **Abilities** to learn more, the mechanics are very interesting)  
 	* Many Quality of Life additions  
