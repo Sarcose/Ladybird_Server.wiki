@@ -37,6 +37,7 @@ At bare minimum, the machines you will need are:
  * A Pumpjack to pump oil out of the ground
  * An oil refinery, to turn oil into buckets of Fuel
  * Finally, a **Rocket Station** where you place the recipe for the Rocket. The ingredients for these components are no more than some redstone and heavy iron plus some less advanced items. Create **multiple rockets** before leaving. Also for every rocket you plan to launch you will need 9 **Rocket Launch Pads**
+ * Probably plan to stay on that planet for a while, as there is a lot to explore. From what I can tell, **Waypoints** are not spawned there. Attempting to Waypoint to and from another planet has not yet been tested. Once a teleportation mod is installed we may be able to use that.
 
 ## Going to Space
 Get in your rocket and press the Open button to open the Rocket menu. Put buckets of fuel into the rocket until it's full, then you can launch it. Be sure you are dressed head to toe in a spacesuit. While launching, if you press the crouch/sneak button you will dismount and fall from the rocket. It takes a while to get out of the Atmosphere.
