@@ -11,13 +11,13 @@ The order to go through the pages should be:
  * **Modlist** - A list of all the mods included in the server. It will be sorted over time.
 
 A non-exhaustive list of everything this server has been supplied with:   
-	* New Mobs, neutral, passive, and aggressive   
-	* New Crops   
-	* New Blocks, including many many variants to existing blocks   
-	* New Items of nearly every category including weapons and tools, even new weapon categories  
-	* New Biomes - Overworld, Underground, and the Nether
-	* New Villages, even villages in the sky and underground  
-	* New Dimensions  
-	* New Content to existing dimensions  
-	* New Mechanics (See **Survival** and **Abilities** to learn more, the mechanics are very interesting)  
-	* Many Quality of Life additions  
+ * New Mobs, neutral, passive, and aggressive   
+ * New Crops   
+ * New Blocks, including many many variants to existing blocks   
+ * New Items of nearly every category including weapons and tools, even new weapon categories  
+ * New Biomes - Overworld, Underground, and the Nether
+ * New Villages, even villages in the sky and underground  
+ * New Dimensions  
+ * New Content to existing dimensions  
+ * New Mechanics (See **Survival** and **Abilities** to learn more, the mechanics are very interesting)  
+ * Many Quality of Life additions  
