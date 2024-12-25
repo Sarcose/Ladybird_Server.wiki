@@ -56,6 +56,7 @@ When you go traveling there are some new equipment you may want to bring.
 To find this mod's content many Quality of Life features have been implemented. Among those are two prominent pieces that give you an excellent option for traveling:
 * The **Explorer's Compass** lets you specify a Structure that it will attempt to locate within a radius.
 * The **Nature's Compass** lets you specify a Biome that it will attempt to locate within a radius.
+* A **Notebook** is available right in the main menu. It's actually a menu item, not an ingame item, so it will be available at all times. It uses the same visual interface that the game's books do.
 
 ## Village Survival
 Living in Villages is a Good Idea for surviving, and there are a few ways that this has been improved:
