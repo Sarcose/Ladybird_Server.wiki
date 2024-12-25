@@ -5,6 +5,7 @@ This page will cover mods that have added items or innate features which add dra
 ## Character Upgrades
 * Combat rolling has been implemented. It has a short cooldown and must be bound in the menu.
 * Health upgrades are available. See **Survival** for more details.
+* Invulnerability period upon spawning in or respawning
 * Over time you may level up your basic hidden statistics. See below under **Skill Levels**
 * When in low health, you may enter an **Adrenaline mode** that gives you increased speed, stamina, and damage. Use it to get away!
 
@@ -46,10 +47,7 @@ The `Level Up` mod provides you the following skill improvements as you level th
 * Not all Skills give you a permanent effect. Sprinting for Example gives some Saturation periodically instead. Swimming only activates while underwater
 
 ## Sleeping Bags & Hammocks
-You can now sleep anywhere (untested in Nether and other dimensions that explode beds) using sleeping bags or hammocks, crafted with basic materials and found in the **Comfort** mod. These items only turn night to day and reset fatigue, they do not set your spawn point.
-
-## Spawn Invulnerability
-For a few seconds after spawning in, your player is invincible to damage.  
+You can now sleep anywhere (untested in Nether and other dimensions that explode beds) using sleeping bags or hammocks, crafted with basic materials and found in the **Comfort** mod. These items only turn night to day and reset fatigue, they do not set your spawn point. 
 
 ## Shapeshifting (Remorphed and Walkers mod)
 Consider this one of the most impactful potential gameplay mechanics. When you defeat a certain number of an enemy, you gain its form in a menu which you can open with `~` (this will likely need to be manually bound for controller input). After transforming, if your form has an ability, it can be activated with `R` and you can then swap to another form with `G`. 
