@@ -9,11 +9,11 @@ This page will cover mods that have added items or innate features which add dra
 * When in low health, you may enter an **Adrenaline mode** that gives you increased speed, stamina, and damage. Use it to get away!
 
 ## Equipment
-More than can possibly be listed in detail. Some examples are:  
-Trinkets of various sorts, that go in trinket slots. Such as rings that confer potion effects, totem-like items that spend their charges when you need them to
-Useful Hats - hats that grant different abilities  
-Bootify - Boots that grant different abilities  
-Hammers and Excavators - tools that can mine 3x3 spaces at a time (possibly more, I don't remember)
+More than can possibly be listed in detail. Some impactful examples are:  
+ * Trinkets of various sorts, that go in trinket slots. Such as rings that confer potion effects, totem-like items that spend their charges when you need them to
+ * Useful Hats - hats that grant different abilities  
+ * Bootify - Boots that grant different abilities  
+ * Hammers and Excavators - tools that can mine 3x3 spaces at a time (possibly more, I don't remember)
 
 ## Vertical Navigation 
 Several major additions to the content of the world have inspired me to seek out solutions for vertical navigation. Namely:    
