@@ -1,6 +1,6 @@
 # New Player Capabilities  
 This page will cover mods that have added items or innate features which add drastically new mechanics.   
-**Pay Special attention to `Transformation`, the biggest mechanics change to the core gameplay.**
+**Pay Special attention to `Shapeshifting`, the biggest mechanics change to the core gameplay.**
 
 ## Character Upgrades
 * Combat rolling has been implemented. It has a short cooldown and must be bound in the menu.
