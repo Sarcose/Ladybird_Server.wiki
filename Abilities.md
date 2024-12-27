@@ -26,7 +26,6 @@ Several major additions to the content of the world have inspired me to seek out
 As such, new items have been added that allow for various levels of flight, vertical navigation, or just feather falling. The end goal was to keep the Elytra as the final, "best" flying option, but that is subjective.    
  * Flying Mounts
  * Changes and upgrades to the **Elytra**
- * A **Jetpack** one can craft
  * Levitation, Feather falling, and high jumping from various items
  * The **Stellaris** mod provides for a rocket that launches you into the sky
  * **Shapeshifting** into a flying creature  
