@@ -43,7 +43,6 @@ Axes Are Weapons\
 Better Archeology\
 Bottled Air\
 Bottle Your Xp\
-Builders Jetpack\
 Combat Roll\
 Waystones\
 
